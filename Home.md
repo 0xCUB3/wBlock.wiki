@@ -1,6 +1,6 @@
 # wBlock
 
-**Welcome to wBlock!** This simple application empowers you to take control of your web browsing experience by blocking unwanted content in Safari. wBlock utilizes powerful filter lists to block ads, trackers, and other annoyances, making your online time cleaner, faster, and more private.
+**Welcome to [wBlock](https://skula.me/project/wblock/)!** wBlock is a free, open-source [Safari ad blocker](https://skula.me/project/wblock/) for Mac, iPhone, iPad, and Apple Vision Pro. See the [Safari ad blocker comparison](https://skula.me/blog/safari-ad-blocker-comparison/) or get wBlock on the [App Store](https://apps.apple.com/us/app/wblock-ad-blocker-for-safari/id6746388723).
 
 ## Getting Started
 
@@ -37,6 +37,6 @@ wBlock includes automatic filter updates to keep your blocking rules current:
 
 ## Support & Feedback
 
-If you have questions, feedback, or need support, please visit the [GitHub repository](https://github.com/0xCUB3/wBlock) for discussions, bug reports, and more resources.
+If you have questions, feedback, or need support, visit the [wBlock website](https://skula.me/project/wblock/) or the [GitHub repository](https://github.com/0xCUB3/wBlock) for discussions, bug reports, and documentation.
 
 **Enjoy a cleaner, faster, and more private web with wBlock!**
